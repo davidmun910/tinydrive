@@ -1,0 +1,27 @@
+# Build trees (one per CMake preset)
+/build/
+/cmake-build-*/
+/out/
+
+# IDEs
+/.idea/
+/.vscode/
+*.swp
+.DS_Store
+
+# User-local CMake presets
+CMakeUserPresets.json
+
+# Data, recordings, checkpoints
+/data/*
+!/data/README.md
+
+# Profiling / benchmark output
+perf.data*
+*.trace
+/results/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
